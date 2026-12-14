@@ -1,0 +1,14 @@
+{
+  "chatMode": "Agent",
+  "threadId": "3773806833665563",
+  "toolExecutionPreference": "default",
+  "perToolExecutionPreferences": {},
+  "perThreadToolExecutionPreferences": {},
+  "perThreadLastUserMessageAt": {
+    "virtual-1": 1784969047154
+  },
+  "autoApproveByDefault": true,
+  "extraSkillDirectories": [],
+  "disabledSkillNames": [],
+  "lastModified": 1784969049408
+}
